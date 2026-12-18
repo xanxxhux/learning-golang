@@ -3,8 +3,9 @@ package main
 import "fmt"
 
 const (
-	MOBILE  = "mob"
-	DESKTOP = "des"
+	MOBILE     = "mob"
+	DESKTOP    = "des"
+	SMARTWATCH = "smw"
 )
 
 func GetVersion(platform string) string {
@@ -13,8 +14,10 @@ func GetVersion(platform string) string {
 		return "Version 0.0.1"
 	case DESKTOP:
 		return "Version 1.0.0"
+	case SMARTWATCH:
+		return "Coming soon"
 	default:
-		return "Unsupported platform!"
+		return "Unsupported platform"
 	}
 }
 
