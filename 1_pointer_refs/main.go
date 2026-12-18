@@ -53,7 +53,8 @@ func main() {
 	p1.PrintInfo()
 
 	newAddr := Address{city: "New York", street: "Baker Street"}
-	p1.GrowOlder() p1.AddHobby("Drawing")
+	p1.GrowOlder()
+	p1.AddHobby("Drawing")
 	p1.UpdateAddress(newAddr)
 	p1.PrintInfo()
 
