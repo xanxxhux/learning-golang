@@ -70,27 +70,13 @@ func TestSumAllTails(t *testing.T) {
 
 func TestClone(t *testing.T) {
 
-	t.Run("clone is same size as original", func(t *testing.T) {
-		original := []int{1, 2, 3}
-		clone := Clone(original)
-
-		if len(original) != len(clone) {
-			t.Fatalf("clone length mismatch: got %d, want %d", len(clone), len(original))
-		}
-	})
-
-	t.Run("clone has same contents as original", func(t *testing.T) {
+	t.Run("successfully clones original", func(t *testing.T) {
 		original := []int{1, 2, 3}
 		clone := Clone(original)
 
 		if !slices.Equal(original, clone) {
 			t.Fatalf("clone content mismatch: got %v, want %v", clone, original)
 		}
-	})
-
-	t.Run("clone does not affect original", func(t *testing.T) {
-		original := []int{1, 2, 3}
-		clone := Clone(original)
 
 		clone[0] = 55555
 		if original[0] == 55555 {
