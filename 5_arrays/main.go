@@ -42,3 +42,13 @@ func SumAllTails(numbersToSum ...[]int) []int {
 	}
 	return sums
 }
+
+func Clone(src []int) []int {
+	arrCopy := make([]int, len(src))
+
+	for i, v := range src {
+		arrCopy[i] = v
+	}
+
+	return arrCopy
+}
